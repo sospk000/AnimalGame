@@ -1,0 +1,4 @@
+turtle
+เต่า
+terrapin, tortoise, turtle
+U+1F422

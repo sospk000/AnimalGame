@@ -1,0 +1,5 @@
+settings = {
+	orientation = { default = "portrait", supported = { "portrait" } },
+	window = { defaultViewWidth = 640, defaultViewHeight = 960, titleText = { default = "Animal Fall" } },
+	android = { usesPermissions = { "android.permission.INTERNET" } },
+}

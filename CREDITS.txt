@@ -1,0 +1,57 @@
+ที่มาของเสียงในเกมสัตว์ตกฟ้า (ตัดให้สั้น ปรับความดัง และกรองเสียงรบกวนจากต้นฉบับ)
+
+elephant.wav: Elephant voice - trumpeting.ogg
+  ผู้บันทึก: தகவலுழவன்
+  สัญญาอนุญาต: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg
+
+lion.wav: Lion raring-sound1TamilNadu178.ogg
+  ผู้บันทึก: த*உழவன்
+  สัญญาอนุญาต: Public domain
+  https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg
+
+panda.wav: Giant panda twittering.ogg
+  ผู้บันทึก: Myself
+  สัญญาอนุญาต: Public domain
+  https://commons.wikimedia.org/wiki/File:Giant_panda_twittering.ogg
+
+penguin.wav: Vocal-individuality-cues-in-the-African-penguin-(Spheniscus-demersus)-a-source-filter-theory-srep17255-s2.oga
+  ผู้บันทึก: Favaro L, Gamba M, Alfieri C, Pessani D, McElligott A
+  สัญญาอนุญาต: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+  https://commons.wikimedia.org/wiki/File:Vocal-individuality-cues-in-the-African-penguin-(Spheniscus-demersus)-a-source-filter-theory-srep17255-s2.oga
+
+dolphin.wav: 161691 felixblume dolphin-screaming-underwater-in-caribbean-sea-mexico.wav
+  ผู้บันทึก: The user Felix.Blume https://freesound.org/people/felix.blume/
+  สัญญาอนุญาต: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  https://commons.wikimedia.org/wiki/File:161691_felixblume_dolphin-screaming-underwater-in-caribbean-sea-mexico.wav
+
+giraffe.wav: Giraffe grunt.oga
+  ผู้บันทึก: Anton Baotic, Florian Sicks and Angela S. Stoeger
+  สัญญาอนุญาต: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Giraffe_grunt.oga
+
+frog.wav: Single Frog Croak.oga
+  ผู้บันทึก: MichaeltheFox8621
+  สัญญาอนุญาต: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Single_Frog_Croak.oga
+
+octopus.wav: Water bubbles chortling.ogg
+  ผู้บันทึก: stephan
+  สัญญาอนุญาต: Public domain
+  https://commons.wikimedia.org/wiki/File:Water_bubbles_chortling.ogg
+
+owl.wav: Strix aluco (iNaturalist sound 856776)
+  ผู้บันทึก: no rights reserved
+  สัญญาอนุญาต: CC0
+  https://www.inaturalist.org/observations/193226830
+
+crocodile.wav: Alligator mississippiensis (iNaturalist sound 2172552)
+  ผู้บันทึก: (c) Jeffrey Harris, some rights reserved (CC BY)
+  สัญญาอนุญาต: CC-BY
+  https://www.inaturalist.org/observations/403407225
+
+turtle.wav, butterfly.wav, catch.wav, wrong.wav, finish.wav: เสียงสังเคราะห์ที่สร้างขึ้นเอง
+octopus.wav เป็นเสียงฟองน้ำจริง ไม่ใช่เสียงของปลาหมึก
+crocodile.wav เป็นเสียงแอลลิเกเตอร์อเมริกัน (วงศ์ใกล้เคียงกับจระเข้)
+
+รูปภาพและข้อมูลในไฟล์ข้อความ: github.com/microsoft/fluentui-emoji (MIT ดู images/LICENSE.txt) ชื่อภาษาไทยเพิ่มเอง
